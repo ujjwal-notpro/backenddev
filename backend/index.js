@@ -2,7 +2,7 @@ import express from 'express'
 const app = express()
 
 app.get('/', (req, res) => {
-    res.send("Hello Ujjwal")
+    res.send("Hello UJJWAL")
 })
 
 //get a list of jokes
