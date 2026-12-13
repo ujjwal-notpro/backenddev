@@ -31,7 +31,7 @@ app.get('/api/jokes', (req, res) => {
         {
             id: 5,
             title: 'Fifth joke',
-            content: 'What is a programmer\'s favorite hangout place? Foo Bar.'
+            content: 'What is a programmer \'s favorite hangout place? Foo Bar.'
         }
     ];
     res.send(jokes);
